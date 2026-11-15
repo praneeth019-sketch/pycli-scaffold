@@ -13,7 +13,7 @@ which the installed scaffolder prints.
 
 1. Check the scaffolder. Run `pycli-scaffold --readme`. If the command is not
    found, tell the user to install it with
-   `uv tool install git+https://github.com/<owner>/<repo>`, and stop. Do not
+   `uv tool install git+https://github.com/praneeth019-sketch/pycli-scaffold`, and stop. Do not
    install it yourself. If `--readme` exits 5, the installed README is missing:
    report a scaffolder bug, and stop.
 2. Read the rules only from that output, which is the scaffolder's README for

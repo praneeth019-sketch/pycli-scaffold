@@ -18,22 +18,22 @@ the agent skill. The generated project has its own README.
 ### Install the scaffolder
 
 The scaffolder is in a private GitHub repository, so you need access to
-`<owner>/<repo>`.
+`praneeth019-sketch/pycli-scaffold`.
 
 ```bash
-uv tool install git+https://github.com/<owner>/<repo>
+uv tool install git+https://github.com/praneeth019-sketch/pycli-scaffold
 ```
 
 Pin a release tag:
 
 ```bash
-uv tool install git+https://github.com/<owner>/<repo>@<tag>
+uv tool install git+https://github.com/praneeth019-sketch/pycli-scaffold@<tag>
 ```
 
 Run it once without installing it:
 
 ```bash
-uvx --from git+https://github.com/<owner>/<repo> pycli-scaffold spec.yaml
+uvx --from git+https://github.com/praneeth019-sketch/pycli-scaffold pycli-scaffold spec.yaml
 ```
 
 Install from a local checkout:
@@ -43,7 +43,7 @@ uv tool install ./pycli-scaffold
 ```
 
 For a private repository over HTTPS, let git use your GitHub credentials with
-`gh auth setup-git`. Over SSH, use `git+ssh://git@github.com/<owner>/<repo>`.
+`gh auth setup-git`. Over SSH, use `git+ssh://git@github.com/praneeth019-sketch/pycli-scaffold`.
 
 ### Install the agent skill
 
