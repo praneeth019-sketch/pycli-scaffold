@@ -1,0 +1,39 @@
+# Exercises REQ-FIXTURE-003, ACC-ALL-SHAPES, ACC-ARG-ORDER, ACC-EMPTY-ARGS
+# Covers every argument shape, optional-before-required ordering, an int literal
+# for a float default, an optional arg with no default, and an empty arguments list.
+tool:
+  name: my_tool
+  description: A tool that exercises every argument shape in one spec.
+commands:
+  - name: list_files
+    description: List files under a directory subject to filters.
+    arguments:
+      - name: limit
+        type: int
+        description: Maximum number of entries to return.
+        required: false
+        default: 10
+      - name: directory
+        type: str
+        description: Directory to search for files.
+        required: true
+      - name: threshold
+        type: float
+        description: Minimum score a file must reach to be listed.
+        required: false
+        default: 0.5
+      - name: scale
+        type: float
+        description: Multiplier applied to each reported score.
+        required: false
+        default: 2
+      - name: recursive
+        type: bool
+        description: Whether to descend into subdirectories.
+      - name: label
+        type: str
+        description: Optional label attached to each listed file.
+        required: false
+  - name: copy_all
+    description: Copy every matched file into the destination directory.
+    arguments: []

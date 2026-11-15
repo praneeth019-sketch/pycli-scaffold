@@ -1,0 +1,32 @@
+# Exercises REQ-FIXTURE-001, ACC-GOLDEN-FILETOOL
+# Golden fixture: str/int/bool arguments, required and optional, and defaults.
+tool:
+  name: filetool
+  description: A small file utility used by the golden CLI tests.
+commands:
+  - name: copy
+    description: Copy a file from one location to another.
+    arguments:
+      - name: src
+        type: str
+        description: Path of the file to copy from.
+        required: true
+      - name: dst
+        type: str
+        description: Path of the file to copy to.
+        required: true
+      - name: retries
+        type: int
+        description: Number of times to retry the copy on failure.
+        required: false
+        default: 3
+      - name: overwrite
+        type: bool
+        description: Whether to overwrite the destination when it exists.
+  - name: list
+    description: List the entries of a directory.
+    arguments:
+      - name: directory
+        type: str
+        description: Directory whose entries should be listed.
+        required: true

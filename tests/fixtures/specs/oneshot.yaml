@@ -1,0 +1,8 @@
+# Exercises REQ-FIXTURE-002, ACC-ONESHOT-NOARGS
+# Fixture whose single command omits the optional `arguments` key entirely.
+tool:
+  name: oneshot
+  description: A one-command tool used to test specs without arguments.
+commands:
+  - name: run_once
+    description: Run the single operation and exit.

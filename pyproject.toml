@@ -1,0 +1,28 @@
+[project]
+name = "pycli-scaffold"
+version = "0.1.0"
+description = "Scaffolder that generates opinionated Python CLI projects."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0.3,<7"]
+
+[project.scripts]
+pycli-scaffold = "pycli_scaffold.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2,<10",
+    "markdown-it-py>=3",
+    "tomli>=2; python_version < '3.11'",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["tests/golden"]
+markers = [
+    "network: needs PyPI or a populated uv cache",
+]

@@ -1,0 +1,23 @@
+# Adversarial text fixture (T-015). Exercises AC-033 on the generated side:
+# quotes, triple quotes, backslashes, format markers, a payload that would
+# write a file if it ever ran, a newline, a tab, a non-ASCII letter and a
+# bidirectional control character (category Cf, allowed by REQ-039).
+# Requirements: REQ-033, REQ-035, REQ-037, REQ-039.
+tool:
+  name: adversarial
+  description: 'Quotes " and """ triple, back\slash, {__import__(''os'')} and %s. Payload: "); import os; open("PWNED","w")#'
+commands:
+  - name: run
+    description: "Run with \"quotes\", {braces} and a first line\nsecond line with a\ttab and café."
+    arguments:
+      - name: payload
+        type: str
+        required: false
+        default: '"); import os; open("PWNED","w")#'
+        description: 'Holds {__import__(''os'')} and %s and a backslash \ too.'
+  - name: show
+    description: "Bidi ‮ reversed‬ text."
+    arguments:
+      - name: flag
+        type: bool
+        description: "Toggle the flag."

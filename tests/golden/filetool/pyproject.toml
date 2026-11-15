@@ -1,0 +1,17 @@
+[project]
+name = "filetool"
+version = "0.1.0"
+description = "A small file utility used by the golden CLI tests."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["typer>=0.29.1,<0.30"]
+
+[project.scripts]
+filetool = "filetool.cli:app"
+
+[dependency-groups]
+dev = ["pytest>=9.2,<10"]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14"]
+build-backend = "uv_build"
