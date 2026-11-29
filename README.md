@@ -17,7 +17,7 @@ the agent skill. The generated project has its own README.
 
 ### Install the scaffolder
 
-The scaffolder is in a private GitHub repository, so you need access to
+The scaffolder is installed straight from its public GitHub repository,
 `praneeth019-sketch/pycli-scaffold`.
 
 ```bash
@@ -41,9 +41,6 @@ Install from a local checkout:
 ```bash
 uv tool install ./pycli-scaffold
 ```
-
-For a private repository over HTTPS, let git use your GitHub credentials with
-`gh auth setup-git`. Over SSH, use `git+ssh://git@github.com/praneeth019-sketch/pycli-scaffold`.
 
 ### Install the agent skill
 
