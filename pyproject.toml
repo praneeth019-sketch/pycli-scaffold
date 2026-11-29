@@ -3,6 +3,8 @@ name = "pycli-scaffold"
 version = "0.1.0"
 description = "Scaffolder that generates opinionated Python CLI projects."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["pyyaml>=6.0.3,<7"]
 
